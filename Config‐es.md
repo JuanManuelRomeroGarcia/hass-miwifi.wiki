@@ -1,0 +1,48 @@
+# Configuración
+
+Después de la instalación, puedes configurar la integración **miwifi (XiaoHack Edition)** con los siguientes parámetros:
+
+---
+
+## ⚙️ Opciones Básicas
+
+| Opción               | Descripción                                                                 |
+|----------------------|------------------------------------------------------------------------------|
+| Dirección IP         | IP del router.                                                               |
+| Contraseña           | Contraseña de administrador del router.                                     |
+| Algoritmo de cifrado | SHA1 o SHA256 (según el firmware de tu router).                             |
+| Rastrear dispositivos| Habilita o deshabilita el seguimiento de dispositivos.                       |
+| Mantener en línea    | Número de minutos para mantener un dispositivo desconectado como "activo".  |
+| Intervalo de escaneo | Frecuencia de consulta al router (en segundos).                             |
+| Tiempo de espera     | Tiempo máximo de espera para las respuestas del router (en segundos).       |
+
+---
+
+## 🧠 Opciones Avanzadas
+
+Al editar la integración, están disponibles opciones adicionales:
+
+| Opción              | Descripción                                                                 |
+|---------------------|------------------------------------------------------------------------------|
+| Días de actividad    | Número de días para mantener en memoria dispositivos inactivos.             |
+| Carga forzada        | Para modo repetidor/mesh: fuerza la carga de todos los dispositivos.        |
+
+> 💡 La opción "Carga forzada" solo aparece si el router está en modo repetidor.
+
+---
+
+## 🧽 Eliminación automática de dispositivos
+
+Los dispositivos inactivos se eliminarán automáticamente una vez pasado el número de **días de actividad** definidos.
+
+Puedes poner `0` para desactivar este comportamiento y mantener todos los dispositivos siempre.
+
+---
+
+## 📝 Editar opciones
+
+Puedes editar la integración desde:
+
+**Ajustes > Dispositivos y servicios > MiWiFi > ⋮ > Configurar**
+
+---
