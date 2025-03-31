@@ -24,10 +24,6 @@
 - [[Example Automation]]
 - [[Ejemplos de automatización|Example Automation/es]]
 
-## 📊 Performance
-- [[Performance Table]]
-- [[Tabla de rendimiento|Performance Table/es]]
-
 ## ❓ FAQ
 - [[FAQ]]
 - [[Preguntas frecuentes|FAQ/es]]
