@@ -1,4 +1,3 @@
-# Entities
 
 The **miwifi (XiaoHack Edition)** integration creates multiple entities in Home Assistant to represent various aspects of your router’s state and functionality.
 
