@@ -2,36 +2,37 @@
 
 ## 📄 General
 - [[Home]]
-- [[Home/es|Inicio]]
+- [[Inicio|Home/es]]
 
 ## 🚀 Installation
 - [[Install]]
-- [[Install/es|Instalación]]
+- [[Instalación|Install/es]]
 
 ## ⚙️ Configuration
 - [[Config]]
-- [[Config/es|Configuración]]
+- [[Configuración|Config/es]]
 
 ## 📡 Entities
 - [[Entities]]
-- [[Entities/es|Entidades]]
+- [[Entidades|Entities/es]]
 
 ## 🛠 Services
 - [[Services]]
-- [[Services/es|Servicios]]
+- [[Servicios|Services/es]]
 
 ## ⚡ Automation
 - [[Example Automation]]
-- [[Example Automation/es|Ejemplos de automatización]]
+- [[Ejemplos de automatización|Example Automation/es]]
 
 ## 📊 Performance
 - [[Performance Table]]
-- [[Performance Table/es|Tabla de rendimiento]]
+- [[Tabla de rendimiento|Performance Table/es]]
 
 ## ❓ FAQ
 - [[FAQ]]
-- [[FAQ/es|Preguntas frecuentes]]
+- [[Preguntas frecuentes|FAQ/es]]
 
 ## ✅ Compatibility
 - [[Supported-routers]]
-- [[Supported-routers/es|Routers compatibles]]
+- [[Routers compatibles|Supported-routers/es]]
+
