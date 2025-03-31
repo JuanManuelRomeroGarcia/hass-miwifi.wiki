@@ -14,7 +14,6 @@ La integración **miwifi (XiaoHack Edition)** permite monitorizar dispositivos y
 - [Automatización de iluminación](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Example-automation-es#automatización-de-iluminación)
 - [Bloqueo de dispositivos](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Example-automation-es#bloqueo-de-dispositivos)
 - [Ejemplos de automatización](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Example-automation-es)
-- [Tabla de rendimiento](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Performance-table-es)
 - [Respuesta Luci](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Events-es#respuesta-luci)
 - [Eventos](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Events-es)
 - [Enviar solicitud](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Services-es#enviar-solicitud)
