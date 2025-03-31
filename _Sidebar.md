@@ -33,6 +33,6 @@
 - [[Preguntas frecuentes|FAQ/es]]
 
 ## ✅ Compatibility
-- [[Supported-routers]]
-- [[Routers compatibles|Supported-routers/es]]
+- [[Supported‐routers]]
+- [[Routers compatibles|Supported‐routers/es]]
 
