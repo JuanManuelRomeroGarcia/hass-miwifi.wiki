@@ -91,23 +91,24 @@ condition: []
 action:
   - choose:
       - conditions:
-          - condition: time
-            at: !input block_time
+          - condition: template
+            value_template: "{{ now().strftime('%H:%M:%S') == block_time }}"
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: true  # true = block WAN (XiaoHack logic)
+              allow: true
       - conditions:
-          - condition: time
-            at: !input unblock_time
+          - condition: template
+            value_template: "{{ now().strftime('%H:%M:%S') == unblock_time }}"
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: false  # false = allow WAN
+              allow: false
 
 mode: single
+
 ```
 
 📎 Note:
