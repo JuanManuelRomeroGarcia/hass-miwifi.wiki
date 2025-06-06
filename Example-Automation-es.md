@@ -38,7 +38,7 @@ action:
       entity_id: switch.device_mac_aa_bb_cc_dd
 ```
 
-## 🔒 Bloqueo automático de MiWiFi WAN: ejemplo de plan de automatización
+## 📖 Bloqueo automático de MiWiFi WAN: ejemplo de plan de automatización
 ```yaml
 blueprint:
   name: MiWiFi - Programar bloqueo de WAN
