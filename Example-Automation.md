@@ -56,7 +56,7 @@ Controls WAN access using the new miwifi.block_device service available starting
 ```yaml
 blueprint:
   name: MiWiFi - Auto Block WAN Schedule
-  description: Automatically block or unblock WAN access for a MiWiFi device at specific times.
+  description: Automatically block or unblock WAN access for a MiWiFi device at scheduled times.
   domain: automation
   input:
     miwifi_device:
@@ -67,6 +67,7 @@ blueprint:
           integration: miwifi
           entity:
             domain: device_tracker
+          multiple: false
     block_time:
       name: Block Time
       description: Time to block WAN access.
@@ -83,24 +84,26 @@ blueprint:
 trigger:
   - platform: time
     at: !input block_time
+    id: block
   - platform: time
     at: !input unblock_time
+    id: unblock
 
 condition: []
 
 action:
   - choose:
       - conditions:
-          - condition: template
-            value_template: "{{ now().strftime('%H:%M:%S') == block_time }}"
+          - condition: trigger
+            id: block
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
               allow: true
       - conditions:
-          - condition: template
-            value_template: "{{ now().strftime('%H:%M:%S') == unblock_time }}"
+          - condition: trigger
+            id: unblock
         sequence:
           - service: miwifi.block_device
             data:
@@ -108,6 +111,7 @@ action:
               allow: false
 
 mode: single
+
 
 ```
 
