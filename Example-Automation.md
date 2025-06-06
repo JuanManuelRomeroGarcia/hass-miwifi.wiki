@@ -38,6 +38,21 @@ action:
 ```
 ## 📖 MiWiFi Auto Block WAN — Automation Blueprint Example
 
+This is an official blueprint to automate WAN access blocking and unblocking for any device managed by the MiWiFi integration.
+
+📌 Location:
+Once downloaded, place it in:
+blueprints/automation/miwifi/block_device.yaml
+
+📌 What does it do?
+
+Allows you to select any device_tracker from MiWiFi.
+
+Lets you define block and unblock times.
+
+Controls WAN access using the new miwifi.block_device service available starting from MiWiFi XiaoHack Edition v3.1.8.
+
+
 ```yaml
 blueprint:
   name: MiWiFi - Auto Block WAN Schedule
@@ -94,3 +109,6 @@ action:
 
 mode: single
 ```
+
+📎 Note:
+You can import this blueprint directly from the Home Assistant UI or place it manually in your blueprints/automation/miwifi/ folder.
