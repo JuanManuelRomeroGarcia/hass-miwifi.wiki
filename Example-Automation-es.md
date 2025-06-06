@@ -38,7 +38,20 @@ action:
       entity_id: switch.device_mac_aa_bb_cc_dd
 ```
 
-## 📖 Bloqueo automático de MiWiFi WAN: ejemplo de plan de automatización
+Este es un blueprint oficial para automatizar el bloqueo y desbloqueo del acceso WAN en cualquier dispositivo gestionado por la integración MiWiFi.
+
+📌 Ubicación:
+Cuando descargues el archivo, colócalo en:
+blueprints/automation/miwifi/block_device.yaml
+
+📌 ¿Qué hace?
+
+Permite seleccionar cualquier device_tracker de MiWiFi.
+
+Define la hora de bloqueo y desbloqueo.
+
+Controla el acceso WAN usando el nuevo servicio miwifi.block_device disponible a partir de MiWiFi XiaoHack Edition v3.1.7.
+
 ```yaml
 blueprint:
   name: MiWiFi - Programar bloqueo de WAN
@@ -96,3 +109,5 @@ action:
 mode: single
 
 ```
+📎 Nota:
+Puedes importar el blueprint desde el UI de Home Assistant o colocarlo directamente en el path blueprints/automation/miwifi/ dentro de tu configuración.
