@@ -66,6 +66,7 @@ blueprint:
           integration: miwifi
           entity:
             domain: device_tracker
+          multiple: false
     block_time:
       name: Hora de bloqueo
       description: Hora a la que se bloqueará el acceso a WAN.
@@ -82,29 +83,31 @@ blueprint:
 trigger:
   - platform: time
     at: !input block_time
+    id: block
   - platform: time
     at: !input unblock_time
+    id: unblock
 
 condition: []
 
 action:
   - choose:
       - conditions:
-          - condition: template
-            value_template: "{{ now().strftime('%H:%M:%S') == block_time }}"
+          - condition: trigger
+            id: block
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: true  # bloquear WAN
+              allow: true
       - conditions:
-          - condition: template
-            value_template: "{{ now().strftime('%H:%M:%S') == unblock_time }}"
+          - condition: trigger
+            id: unblock
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: false  # permitir WAN
+              allow: false
 
 mode: single
 
