@@ -50,7 +50,7 @@ Permite seleccionar cualquier device_tracker de MiWiFi.
 
 Define la hora de bloqueo y desbloqueo.
 
-Controla el acceso WAN usando el nuevo servicio miwifi.block_device disponible a partir de MiWiFi XiaoHack Edition v3.1.7.
+Controla el acceso WAN usando el nuevo servicio miwifi.block_device disponible a partir de MiWiFi XiaoHack Edition v3.1.8.
 
 ```yaml
 blueprint:
