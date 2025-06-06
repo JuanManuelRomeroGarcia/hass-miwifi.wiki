@@ -36,7 +36,7 @@ action:
     target:
       entity_id: switch.device_mac_aa_bb_cc_dd
 ```
-📖 MiWiFi Auto Block WAN — Automation Blueprint Example
+## 📖 MiWiFi Auto Block WAN — Automation Blueprint Example
 
 ```yaml
 blueprint:
