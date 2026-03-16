@@ -67,26 +67,26 @@ blueprint:
           entity:
             domain: device_tracker
           multiple: false
-    block_time:
-      name: Hora de bloqueo
-      description: Hora a la que se bloqueará el acceso a WAN.
-      default: "23:00:00"
-      selector:
-        time: {}
     unblock_time:
       name: Hora de desbloqueo
       description: Hora a la que se permitirá nuevamente el acceso a WAN.
       default: "07:00:00"
       selector:
         time: {}
+    block_time:
+      name: Hora de bloqueo
+      description: Hora a la que se bloqueará el acceso a WAN.
+      default: "23:00:00"
+      selector:
+        time: {}
 
 trigger:
   - platform: time
-    at: !input block_time
-    id: block
-  - platform: time
     at: !input unblock_time
     id: unblock
+  - platform: time
+    at: !input block_time
+    id: block
 
 condition: []
 
@@ -94,20 +94,20 @@ action:
   - choose:
       - conditions:
           - condition: trigger
-            id: block
-        sequence:
-          - service: miwifi.block_device
-            data:
-              device_id: !input miwifi_device
-              allow: true
-      - conditions:
-          - condition: trigger
             id: unblock
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: false
+              allow: true   # ✅ desbloquea / permite WAN
+      - conditions:
+          - condition: trigger
+            id: block
+        sequence:
+          - service: miwifi.block_device
+            data:
+              device_id: !input miwifi_device
+              allow: false  # ✅ bloquea WAN
 
 mode: single
 
