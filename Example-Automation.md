@@ -55,39 +55,39 @@ Controls WAN access using the new miwifi.block_device service available starting
 
 ```yaml
 blueprint:
-  name: MiWiFi - Auto Block WAN Schedule
-  description: Automatically block or unblock WAN access for a MiWiFi device at scheduled times.
+  name: MiWiFi - Schedule WAN Blocking
+  description: Automatically blocks or unblocks WAN access for a MiWiFi device at defined times.
   domain: automation
   input:
     miwifi_device:
       name: MiWiFi Device
-      description: Select the MiWiFi device to control WAN access.
+      description: Select the MiWiFi device to apply WAN access control to.
       selector:
         device:
           integration: miwifi
           entity:
             domain: device_tracker
           multiple: false
-    block_time:
-      name: Block Time
-      description: Time to block WAN access.
-      default: "23:00:00"
-      selector:
-        time: {}
     unblock_time:
       name: Unblock Time
-      description: Time to unblock WAN access.
+      description: Time at which WAN access will be allowed again.
       default: "07:00:00"
+      selector:
+        time: {}
+    block_time:
+      name: Block Time
+      description: Time at which WAN access will be blocked.
+      default: "23:00:00"
       selector:
         time: {}
 
 trigger:
   - platform: time
-    at: !input block_time
-    id: block
-  - platform: time
     at: !input unblock_time
     id: unblock
+  - platform: time
+    at: !input block_time
+    id: block
 
 condition: []
 
@@ -95,20 +95,20 @@ action:
   - choose:
       - conditions:
           - condition: trigger
-            id: block
-        sequence:
-          - service: miwifi.block_device
-            data:
-              device_id: !input miwifi_device
-              allow: true
-      - conditions:
-          - condition: trigger
             id: unblock
         sequence:
           - service: miwifi.block_device
             data:
               device_id: !input miwifi_device
-              allow: false
+              allow: true   # ✅ unblocks / allows WAN
+      - conditions:
+          - condition: trigger
+            id: block
+        sequence:
+          - service: miwifi.block_device
+            data:
+              device_id: !input miwifi_device
+              allow: false  # ✅ blocks WAN
 
 mode: single
 
