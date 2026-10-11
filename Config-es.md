@@ -46,3 +46,7 @@ Puedes editar la integración desde:
 **Ajustes > Dispositivos y servicios > MiWiFi > ⋮ > Configurar**
 
 ---
+
+## Sustitución de MAC privadas (próxima actualización)
+
+Configura cada aparato en los ajustes del nodo principal del panel. Usa una regla por aparato físico único, un alias del router por línea y guarda. Es distinto de la purga por días de actividad. Lee la [guía completa](Random-MAC-addresses-es): se eliminan entidades MiWiFi anteriores y no se transfieren referencias de automatizaciones o personas.

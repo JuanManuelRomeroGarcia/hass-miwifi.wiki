@@ -32,3 +32,11 @@
 - [[Supported‐routers]]
 - [[Routers compatibles|Supported‐routers/es]]
 
+
+## Private MACs / MAC privadas
+- [Automatic MAC replacement](Random-MAC-addresses)
+- [Sustitución automática de MAC](Random-MAC-addresses-es)
+
+## Diagnostics / Diagnósticos
+- [Mesh support](Diagnostics)
+- [Soporte mesh](Diagnostics-es)

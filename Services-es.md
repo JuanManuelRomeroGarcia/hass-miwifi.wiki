@@ -53,3 +53,11 @@ Este servicio es útil para probar o depurar el cifrado de la contraseña que se
 
 - Usa **Herramientas para desarrolladores > Servicios** en Home Assistant para ejecutar estos servicios manualmente.
 - Si el router no responde como se espera, `send_request` puede ayudarte a diagnosticar el problema.
+
+## Configurar sustitución de MAC (próxima actualización)
+
+La acción de administrador miwifi.configure_mac_replacement sustituye todas las reglas del objeto clients. Incluye las que quieras conservar; un objeto clients vacío desactiva la sustitución. El panel permite lo mismo sin YAML. Consulta [ejemplos, efectos de la eliminación y condiciones](Random-MAC-addresses-es#acción-yaml).
+
+## Purga selectiva (próxima actualización)
+
+El campo opcional macs limita miwifi.purge_inactive_devices a una lista no vacía de MAC explícitas. La antigüedad sigue aplicándose y la actividad reciente en cualquier nodo protege al cliente. Con selección de MAC y limpieza de huérfanos pueden eliminarse sus sensores antiguos. Simula con apply: false antes de aplicar. La supresión persiste tras recargar y reiniciar, hasta detectar una conexión real.
