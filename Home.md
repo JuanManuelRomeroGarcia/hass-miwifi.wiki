@@ -65,9 +65,9 @@ The **miwifi (XiaoHack Edition)** integration allows you to monitor devices and 
 
 
 
-## Upcoming update after v3.8.4
+## MiWiFi v3.9.0
 
 - [Private MAC addresses and automatic replacement](Random-MAC-addresses)
 - [Diagnostics and mesh support](Diagnostics)
 
-These guides describe the development build being tested; the features are not yet in the published v3.8.4 release.
+These features are available in v3.9.0 and later. Update MiWiFi through HACS and restart Home Assistant.

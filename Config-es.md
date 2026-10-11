@@ -47,6 +47,6 @@ Puedes editar la integración desde:
 
 ---
 
-## Sustitución de MAC privadas (próxima actualización)
+## Sustitución de MAC privadas (v3.9.0 y posteriores)
 
 Configura cada aparato en los ajustes del nodo principal del panel. Usa una regla por aparato físico único, un alias del router por línea y guarda. Es distinto de la purga por días de actividad. Lee la [guía completa](Random-MAC-addresses-es): se eliminan entidades MiWiFi anteriores y no se transfieren referencias de automatizaciones o personas.

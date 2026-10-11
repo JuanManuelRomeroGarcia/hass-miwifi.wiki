@@ -57,10 +57,10 @@ This is useful for testing or debugging the encrypted password sent to the route
 
 
 
-## Configure automatic MAC replacement (upcoming release)
+## Configure automatic MAC replacement (v3.9.0 and later)
 
 The administrator-only action miwifi.configure_mac_replacement replaces the entire saved clients object. Include all rules to keep; an empty clients object disables replacement. The panel provides the same action without YAML. See [configuration examples, deletion effects and safeguards](Random-MAC-addresses#yaml-action).
 
-## Selective inactivity purge (upcoming release)
+## Selective inactivity purge (v3.9.0 and later)
 
 The optional macs field restricts miwifi.purge_inactive_devices to a non-empty list of explicit MACs. Inactivity checks still apply; recent activity on any loaded node protects a client. With explicit MAC selection and orphan cleanup, matching old client sensors can also be removed. Simulate with apply: false before applying. Purged MAC suppression persists across reloads and restarts, until a real connection is reported.

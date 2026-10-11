@@ -1,6 +1,6 @@
 # Diagnósticos y soporte mesh
 
-> La captura `mesh_support` descrita aquí está preparada para la próxima actualización posterior a v3.8.4. Actualmente está disponible en la versión de desarrollo en pruebas.
+> Disponibilidad: **v3.9.0 y posteriores** para la captura `mesh_support` descrita aquí.
 
 ## Descargar el diagnóstico de Home Assistant
 

@@ -1,6 +1,6 @@
 # Diagnostics and mesh support
 
-> The `mesh_support` capture described below is prepared for the next release after v3.8.4; it is currently available in the development build being tested.
+> Availability: **v3.9.0 and later** for the `mesh_support` capture described below.
 
 ## Download the Home Assistant diagnostics
 
@@ -30,4 +30,4 @@ For private-MAC replacement, also describe the configured router-name aliases an
 
 A missing parent match, a trailing-whitespace flag or an absent active IP is evidence to investigate, not proof of the entire cause. A download made halfway through an update can contain a transient pre-completion count; compare the completed-refresh events. Successful results on one router setup do not close a report from another model or firmware without its user's verification.
 
-For duplicate clients, see [private MAC addresses](Random-MAC-addresses).
+For the implementation and collection details, see [mesh support capture](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/blob/main/tests/MESH_SUPPORT.md). For duplicate clients, see [private MAC addresses](Random-MAC-addresses).

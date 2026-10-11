@@ -1,6 +1,6 @@
 # MAC privadas y sustitución automática
 
-> Disponibilidad: esta guía describe la próxima actualización posterior a v3.8.4 y la versión de desarrollo que se está probando. La versión publicada v3.8.4 todavía no incluye esta función.
+> Disponibilidad: **v3.9.0 y posteriores**. Las versiones anteriores no incluyen la sustitución automática de MAC privadas.
 
 ## Por qué aparecen varias fichas del mismo móvil o reloj
 
@@ -77,4 +77,4 @@ data:
 
 ## Validación realizada
 
-Las pruebas locales cubren alias, fichas históricas que solo quedan en el registro, datos recientes de todos los nodos, MAC simultáneas conectadas, actividad desconocida, persistencia, eliminación entre nodos y protección de entidades ajenas. En una instalación real de HA se confirmó la eliminación de una MAC anterior de un Redmi y la ficha antigua no disponible de un reloj renombrado. Falta confirmar el resultado del último reinicio completo de HA. Esto no demuestra un comportamiento idéntico en todos los modelos y firmware.
+Las pruebas locales cubren alias, fichas históricas que solo quedan en el registro, datos recientes de todos los nodos, MAC simultáneas conectadas, actividad desconocida, persistencia, eliminación entre nodos y protección de entidades ajenas. En una instalación real de HA se confirmó la eliminación de una MAC anterior de un Redmi y la ficha antigua no disponible de un reloj renombrado. El mantenedor confirmó el funcionamiento correcto tras el último reinicio completo de HA. Esto no demuestra un comportamiento idéntico en todos los modelos y firmware.

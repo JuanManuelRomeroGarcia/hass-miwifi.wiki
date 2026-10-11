@@ -14,8 +14,8 @@
 
 ### ¿Por qué vuelve una ficha antigua después de borrarla?
 
-Los registros guardados o desconectados del router pueden recrear una MAC antigua. La próxima actualización conserva la supresión tras purgar o sustituir, hasta una reconexión real. La sustitución por nombres únicos es opcional y espera una MAC conectada y datos recientes de todos los nodos. [Guía de MAC privadas](Random-MAC-addresses-es).
+Los registros guardados o desconectados del router pueden recrear una MAC antigua. MiWiFi v3.9.0 conserva la supresión tras purgar o sustituir, hasta una reconexión real. La sustitución por nombres únicos es opcional y espera una MAC conectada y datos recientes de todos los nodos. [Guía de MAC privadas](Random-MAC-addresses-es).
 
 ### ¿Dónde está la entidad de actualización del panel?
 
-El panel está integrado en MiWiFi. La próxima actualización retira su actualizador separado obsoleto; actualiza la integración desde HACS. Las entidades de actualización del firmware del router siguen disponibles.
+El panel está integrado en MiWiFi. MiWiFi v3.9.0 retira su actualizador separado obsoleto; actualiza la integración desde HACS. Las entidades de actualización del firmware del router siguen disponibles.

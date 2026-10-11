@@ -47,6 +47,6 @@ You can edit the integration by going to:
 
 ---
 
-## Automatic replacement of private MACs (upcoming release)
+## Automatic replacement of private MACs (v3.9.0 and later)
 
 Configure individual clients in the main router's panel settings. Use one rule per unique physical client, with one router-name alias per line, and save. This is separate from activity-day purging. Read the [complete guide](Random-MAC-addresses) before enabling it: old MiWiFi entities are deleted and automation/person references are not transferred.
