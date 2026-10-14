@@ -50,3 +50,7 @@ Puedes editar la integración desde:
 ## Sustitución de MAC privadas (v3.9.0 y posteriores)
 
 Configura cada aparato en los ajustes del nodo principal del panel. Usa una regla por aparato físico único, un alias del router por línea y guarda. Es distinto de la purga por días de actividad. Lee la [guía completa](Random-MAC-addresses-es): se eliminan entidades MiWiFi anteriores y no se transfieren referencias de automatizaciones o personas.
+
+## Reservas DHCP (v3.10.0)
+
+Abre MiWiFi → DHCP. El único principal confirmado y sus reservas cargan automáticamente, mostrando nombre e IP. Las operaciones de añadir, editar y eliminar requieren administrador y están verificadas inicialmente para BE10000 / RC01 con firmware 1.1.56 y DHCP activo. Otros principales con respuestas compatibles quedan en solo lectura. Los nodos mesh se excluyen; si hay varias redes con su propio principal se elige la correspondiente. No cambia el rango DHCP ni migra reservas con las reglas de MAC privadas. [Guía completa](DHCP-reservations-es).

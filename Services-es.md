@@ -61,3 +61,7 @@ La acción de administrador miwifi.configure_mac_replacement sustituye todas las
 ## Purga selectiva (v3.9.0 y posteriores)
 
 El campo opcional macs limita miwifi.purge_inactive_devices a una lista no vacía de MAC explícitas. La antigüedad sigue aplicándose y la actividad reciente en cualquier nodo protege al cliente. Con selección de MAC y limpieza de huérfanos pueden eliminarse sus sensores antiguos. Simula con apply: false antes de aplicar. La supresión persiste tras recargar y reiniciar, hasta detectar una conexión real.
+
+## Reservas DHCP en el panel (v3.10.0)
+
+Usa MiWiFi → DHCP con una cuenta administradora para gestionar reservas en el principal confirmado. La vista utiliza comandos websocket específicos y validados; no hace falta construir escrituras LuCI manualmente ni sustituir toda la lista de reservas. El soporte inicial de escritura es BE10000 / RC01 con firmware 1.1.56. Consulta la [guía DHCP](DHCP-reservations-es) para conocer límites, conflictos de direcciones y recuperación tras un cambio no verificado. Es independiente de la sustitución de MAC privadas.

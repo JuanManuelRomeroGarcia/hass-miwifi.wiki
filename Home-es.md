@@ -37,3 +37,11 @@ La integración **miwifi (XiaoHack Edition)** permite monitorizar dispositivos y
 - [Diagnósticos y soporte mesh](Diagnostics-es)
 
 Estas funciones están disponibles en v3.9.0 y posteriores. Actualiza MiWiFi desde HACS y reinicia Home Assistant.
+
+## MiWiFi v3.10.0
+
+Reservas DHCP desde el panel integrado y mejoras de roles mesh y recuperación ante errores opcionales (#346). El principal carga automáticamente; los nodos no gestionan reservas. Las escrituras DHCP iniciales están verificadas para BE10000 / RC01 con firmware 1.1.56.
+
+- [Reservas DHCP](DHCP-reservations-es)
+- [DHCP reservations in English](DHCP-reservations)
+- [Notas de v3.10.0](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/releases/tag/v3.10.0)

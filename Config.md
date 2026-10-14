@@ -50,3 +50,7 @@ You can edit the integration by going to:
 ## Automatic replacement of private MACs (v3.9.0 and later)
 
 Configure individual clients in the main router's panel settings. Use one rule per unique physical client, with one router-name alias per line, and save. This is separate from activity-day purging. Read the [complete guide](Random-MAC-addresses) before enabling it: old MiWiFi entities are deleted and automation/person references are not transferred.
+
+## DHCP reservations (v3.10.0)
+
+Open MiWiFi → DHCP. The sole confirmed main router and its reservations load automatically, showing its name and IP. Administrator-only add/edit/delete operations are initially verified for BE10000 / RC01 firmware 1.1.56 with DHCP enabled; other compatible main-router responses are read-only. Mesh nodes are excluded, and multiple independent main routers require choosing the network. This does not change the DHCP pool or migrate reservations with private-MAC entity replacement. See the [DHCP guide](DHCP-reservations) and [Spanish guide](DHCP-reservations-es).

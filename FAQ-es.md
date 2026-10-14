@@ -19,3 +19,11 @@ Los registros guardados o desconectados del router pueden recrear una MAC antigu
 ### ¿Dónde está la entidad de actualización del panel?
 
 El panel está integrado en MiWiFi. MiWiFi v3.9.0 retira su actualizador separado obsoleto; actualiza la integración desde HACS. Las entidades de actualización del firmware del router siguen disponibles.
+
+### ¿Puedo gestionar reservas DHCP desde HA?
+
+Desde v3.10.0, los administradores pueden usar MiWiFi → DHCP en el principal confirmado. Si solo hay uno, carga automáticamente. Las escrituras iniciales están habilitadas para BE10000 / RC01 con firmware 1.1.56. El AX1800 con firmware 3.0.34 sigue pendiente de verificar (#314). Los demás principales compatibles quedan en solo lectura y los nodos se excluyen. [Guía DHCP](DHCP-reservations-es).
+
+### ¿La sustitución automática de MAC mueve una reserva DHCP?
+
+No. Limpia los dispositivos antiguos de MiWiFi en HA, pero la reserva continúa ligada a una MAC del router. Gestiona su nueva reserva expresamente o utiliza una MAC estable para esa red. Guardar no fuerza la renovación de una concesión existente. Ante un cambio no verificado, actualiza la lista y comprueba el resultado antes de repetirlo.

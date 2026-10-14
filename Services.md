@@ -64,3 +64,7 @@ The administrator-only action miwifi.configure_mac_replacement replaces the enti
 ## Selective inactivity purge (v3.9.0 and later)
 
 The optional macs field restricts miwifi.purge_inactive_devices to a non-empty list of explicit MACs. Inactivity checks still apply; recent activity on any loaded node protects a client. With explicit MAC selection and orphan cleanup, matching old client sensors can also be removed. Simulate with apply: false before applying. Purged MAC suppression persists across reloads and restarts, until a real connection is reported.
+
+## DHCP reservations in the panel (v3.10.0)
+
+Use MiWiFi → DHCP for administrator-only reservation management on the confirmed main router. The page uses dedicated validated websocket commands rather than asking users to build raw LuCI writes or rewrite a complete reservation list. Initial write support is BE10000 / RC01 firmware 1.1.56; see [DHCP reservations](DHCP-reservations) for capability limits, conflict checks and ambiguous-write recovery. This is separate from private-MAC replacement.

@@ -40,3 +40,7 @@
 ## Diagnostics / Diagnósticos
 - [Mesh support](Diagnostics)
 - [Soporte mesh](Diagnostics-es)
+
+## DHCP reservations / Reservas DHCP
+- [DHCP reservations](DHCP-reservations)
+- [Reservas DHCP](DHCP-reservations-es)
