@@ -79,3 +79,9 @@ DHCP reservation management in the bundled panel and topology-based mesh role/re
 - [DHCP reservations](DHCP-reservations)
 - [Reservas DHCP en español](DHCP-reservations-es)
 - [v3.10.0 release notes](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/releases/tag/v3.10.0)
+
+## Panel views and RD08 support (v3.11.0)
+
+- [Choose cards, lists or configurable device tables](Panel-device-view); includes mobile behavior and browser preferences.
+- [BE6500 Pro / RD08 client categories and dual WAN](BE6500-Pro); verified scope, WAN2 sensor and firmware RAM limitations.
+- [v3.11.0 release notes](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/releases/tag/v3.11.0). Update through HACS, restart HA and refresh the panel.

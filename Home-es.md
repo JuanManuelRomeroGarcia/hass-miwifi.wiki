@@ -45,3 +45,9 @@ Reservas DHCP desde el panel integrado y mejoras de roles mesh y recuperación a
 - [Reservas DHCP](DHCP-reservations-es)
 - [DHCP reservations in English](DHCP-reservations)
 - [Notas de v3.10.0](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/releases/tag/v3.10.0)
+
+## Vistas del panel y soporte RD08 (v3.11.0)
+
+- [Tarjetas, listas y tablas configurables](Panel-device-view-es), con comportamiento en móvil y preferencias del navegador.
+- [Categorías y doble WAN en BE6500 Pro / RD08](BE6500-Pro-es): alcance verificado, sensor WAN2 y límites de RAM del firmware.
+- [Notas de v3.11.0](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/releases/tag/v3.11.0). Actualiza desde HACS, reinicia HA y refresca el panel.

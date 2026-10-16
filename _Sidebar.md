@@ -44,3 +44,9 @@
 ## DHCP reservations / Reservas DHCP
 - [DHCP reservations](DHCP-reservations)
 - [Reservas DHCP](DHCP-reservations-es)
+
+## Panel and RD08 / Panel y RD08 (v3.11.0)
+- [Cards, lists and device tables](Panel-device-view)
+- [Tarjetas, listas y tablas de dispositivos](Panel-device-view-es)
+- [BE6500 Pro: categories and WAN2](BE6500-Pro)
+- [BE6500 Pro: categorías y WAN2](BE6500-Pro-es)
