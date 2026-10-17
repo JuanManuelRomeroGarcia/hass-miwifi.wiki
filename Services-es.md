@@ -65,3 +65,7 @@ El campo opcional macs limita miwifi.purge_inactive_devices a una lista no vací
 ## Reservas DHCP en el panel (v3.10.0)
 
 Usa MiWiFi → DHCP con una cuenta administradora para gestionar reservas en el principal confirmado. La vista utiliza comandos websocket específicos y validados; no hace falta construir escrituras LuCI manualmente ni sustituir toda la lista de reservas. El soporte inicial de escritura es BE10000 / RC01 con firmware 1.1.56. Consulta la [guía DHCP](DHCP-reservations-es) para conocer límites, conflictos de direcciones y recuperación tras un cambio no verificado. Es independiente de la sustitución de MAC privadas.
+
+## Filtro opcional de MAC para la purga (v3.12.0)
+
+En `miwifi.purge_inactive_devices`, `macs` es una lista opcional con una o más direcciones MAC. Si no se activa, se revisan todos los clientes; si se proporciona, solo se consideran los indicados. Se conservan los requisitos de inactividad y las demás protecciones. Si se incluyen huérfanos, también se consideran sus sensores sin tracker. `apply: false` sigue siendo el valor predeterminado de simulación; añadir una MAC no evita ninguna protección.

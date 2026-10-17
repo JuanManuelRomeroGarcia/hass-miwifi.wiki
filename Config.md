@@ -54,3 +54,7 @@ Configure individual clients in the main router's panel settings. Use one rule p
 ## DHCP reservations (v3.10.0)
 
 Open MiWiFi → DHCP. The sole confirmed main router and its reservations load automatically, showing its name and IP. Administrator-only add/edit/delete operations are initially verified for BE10000 / RC01 firmware 1.1.56 with DHCP enabled; other compatible main-router responses are read-only. Mesh nodes are excluded, and multiple independent main routers require choosing the network. This does not change the DHCP pool or migrate reservations with private-MAC entity replacement. See the [DHCP guide](DHCP-reservations) and [Spanish guide](DHCP-reservations-es).
+
+## Options menu from v3.12.0
+
+Shared mesh settings and per-device settings now have separate steps. See [mesh settings, manual AP role and safe node cleanup](Mesh-options) ([español](Mesh-options-es)). A previously enabled force-load option remains visible even if the current role is temporarily unknown.

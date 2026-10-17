@@ -31,3 +31,7 @@ Para sustitución de MAC privadas, describe también los alias de nombres config
 Un padre sin correspondencia, un indicador de espacios en una IP o la ausencia de IP activa son pistas, no la explicación completa por sí solos. Una descarga a mitad de actualización puede contener un contador transitorio; compara los eventos de actualización terminada. Que funcione en una instalación no resuelve automáticamente un informe de otro modelo o firmware sin su verificación.
 
 Consulta también la guía de [MAC privadas](Random-MAC-addresses-es).
+
+## Consultas API nuevas (v3.12.0)
+
+La casilla opcional del panel consulta un catálogo limitado de lecturas en todos los routers cargados y exporta respuestas, fallos y omisiones en un ZIP privado para administradores. Consulta el [catálogo, privacidad y límites](Router-API-diagnostics-es). Es distinto del historial mesh_support descrito arriba.

@@ -54,3 +54,7 @@ Configura cada aparato en los ajustes del nodo principal del panel. Usa una regl
 ## Reservas DHCP (v3.10.0)
 
 Abre MiWiFi → DHCP. El único principal confirmado y sus reservas cargan automáticamente, mostrando nombre e IP. Las operaciones de añadir, editar y eliminar requieren administrador y están verificadas inicialmente para BE10000 / RC01 con firmware 1.1.56 y DHCP activo. Otros principales con respuestas compatibles quedan en solo lectura. Los nodos mesh se excluyen; si hay varias redes con su propio principal se elige la correspondiente. No cambia el rango DHCP ni migra reservas con las reglas de MAC privadas. [Guía completa](DHCP-reservations-es).
+
+## Menú de opciones desde v3.12.0
+
+Los ajustes globales de la malla y los de cada dispositivo se guardan por separado. Consulta [ajustes de malla, modo AP y limpieza de nodos](Mesh-options-es). Una carga forzada ya activada sigue visible aunque el rol actual sea temporalmente desconocido.

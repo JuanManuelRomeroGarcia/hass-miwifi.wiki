@@ -50,3 +50,9 @@
 - [Tarjetas, listas y tablas de dispositivos](Panel-device-view-es)
 - [BE6500 Pro: categories and WAN2](BE6500-Pro)
 - [BE6500 Pro: categorías y WAN2](BE6500-Pro-es)
+
+## Mesh options and diagnostics (v3.12.0)
+- [Mesh and device settings](Mesh-options)
+- [Ajustes de malla y dispositivo](Mesh-options-es)
+- [Fresh API diagnostics](Router-API-diagnostics)
+- [Diagnóstico API ampliado](Router-API-diagnostics-es)

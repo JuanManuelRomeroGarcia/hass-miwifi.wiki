@@ -68,3 +68,7 @@ The optional macs field restricts miwifi.purge_inactive_devices to a non-empty l
 ## DHCP reservations in the panel (v3.10.0)
 
 Use MiWiFi → DHCP for administrator-only reservation management on the confirmed main router. The page uses dedicated validated websocket commands rather than asking users to build raw LuCI writes or rewrite a complete reservation list. Initial write support is BE10000 / RC01 firmware 1.1.56; see [DHCP reservations](DHCP-reservations) for capability limits, conflict checks and ambiguous-write recovery. This is separate from private-MAC replacement.
+
+## Optional purge MAC filter (v3.12.0)
+
+In `miwifi.purge_inactive_devices`, `macs` is an optional non-empty list of MAC addresses. Omit it to check all clients; provide it to restrict eligible candidates. Inactivity checks and other safeguards remain in force. With orphan cleanup enabled, matching client sensors without a tracker can also be considered. `apply: false` remains the preview default; adding a MAC never bypasses safeguards.
