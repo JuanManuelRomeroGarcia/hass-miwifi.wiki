@@ -62,3 +62,12 @@ comprueba principal y nodos, errores y omisiones, y verifica que no aparecen
 contraseñas ni tokens. Compara con el volcado por bloques y confirma que las redes,
 reservas, reglas y actualización normal de clientes no han cambiado.
 Esta prueba no publica una versión nueva.
+
+## API compatibility trial / Prueba de compatibilidad
+
+La preparación local posterior a 3.13.0 amplía las lecturas verificadas RC01/RC06:
+mapa de puertos, control térmico RC01, preferencias mesh, steering RC06,
+configuración Multi-WAN y WPS/NFC, con omisiones explícitas por modelo y rol.
+No alimenta nuevos sensores ni cambia el sondeo habitual. Las unidades térmicas
+y el significado de `wpa3_only` requieren la interpretación descrita en la
+[guía de muestras API](Router-API-live-es).

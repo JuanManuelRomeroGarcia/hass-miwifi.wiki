@@ -63,3 +63,13 @@ Generate a full archive, check main/node entries, errors and omissions, and
 verify that passwords and tokens are absent. Compare a normal section-based
 dump as well. Confirm Wi-Fi, reservations, rules and normal client updates remain
 unchanged. This trial does not publish another version.
+
+## API compatibility trial / Prueba de compatibilidad
+
+The local post-3.13.0 preparation adds model/role-scoped RC01/RC06 port maps,
+RC01 thermal-control data, mesh preferences, RC06 steering, Multi-WAN configuration
+and WPS/NFC reads. These do not add sensors or change normal polling. RC01 1.1.56
+reports the hottest of seven Celsius inputs and measured-or-estimated fan RPM;
+do not label them exclusive CPU temperature or always-measured fan speed. These
+WPS/NFC fields do not establish per-radio SAE/PMF. A standalone
+live-sampling tool and its [Spanish guide](Router-API-live-es) help compare data.

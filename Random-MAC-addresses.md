@@ -56,7 +56,7 @@ Replacement removes the old MAC's **MiWiFi tracker and client sensors**, includi
 | Other integration entities remain on the old device | Their device row is preserved; only MiWiFi-owned client entities are removed. |
 | Changes vanish after navigating away | Press Save before leaving the page. |
 
-For unresolved cases, report versions, router models/firmware, configured name aliases and whether each node is refreshing. Download integration diagnostics after reproducing the problem. Share **only `mesh_support`** publicly for mesh routing/counter investigation: it anonymizes MAC/IP/entry identifiers across the loaded nodes. It deliberately omits client names and does not contain replacement rules. The older diagnostic sections can contain ordinary private device/network data; do not publish the entire JSON unreviewed. See [mesh support capture](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/blob/main/tests/MESH_SUPPORT.md).
+For unresolved cases, report versions, router models/firmware, configured name aliases and whether each node is refreshing. Download integration diagnostics after reproducing the problem. Share **only `mesh_support`** publicly for mesh routing/counter investigation: it anonymizes MAC/IP/entry identifiers across the loaded nodes. It deliberately omits client names and does not contain replacement rules. The older diagnostic sections can contain ordinary private device/network data; do not publish the entire JSON unreviewed. See [mesh support capture](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/wiki/Mesh-support-capture).
 
 ## YAML action
 

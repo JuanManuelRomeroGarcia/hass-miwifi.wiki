@@ -56,3 +56,16 @@
 - [Ajustes de malla y dispositivo](Mesh-options-es)
 - [Fresh API diagnostics](Router-API-diagnostics)
 - [Diagnóstico API ampliado](Router-API-diagnostics-es)
+
+## API compatibility / Compatibilidad de APIs
+- [Help test / Colaborar](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/discussions/374)
+- [English guide](Router-API-community)
+- [Guía en español](Router-API-community-es)
+- [HTTP samples](Router-API-live-es)
+- [SSH inventory](Inventario-APIs-SSH-es)
+- [Presence timing](Presence-timing)
+- [Tiempos de presencia](Presence-timing-es)
+- [Entity translations](Entity-translations)
+- [Traducciones de entidades](Entity-translations-es)
+- [Authentication security](Authentication-security)
+- [Seguridad de autenticación](Authentication-security-es)

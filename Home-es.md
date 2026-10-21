@@ -1,5 +1,14 @@
 # MiWiFi para Home Assistant (XiaoHack Edition)
 
+## Help test router compatibility / Ayuda a comprobar tu router
+
+Run the optional tools on your PC and share reviewed reports in [Discussion #374](https://github.com/JuanManuelRomeroGarcia/hass-miwifi/discussions/374).
+Ejecuta las herramientas voluntarias desde el PC y comparte los informes revisados en la discusión.
+
+- [English guide](Router-API-community) · [Guía en español](Router-API-community-es)
+- No test integration installation required / No requiere instalar una integración de prueba en HA.
+
+
 > ⚠️ En firmwares modificados, **es posible que no todas las funcionalidades funcionen correctamente**.  
 > ✅ Esta integración es compatible con routers con firmware original o firmware original parcheado de MiWiFi.
 
